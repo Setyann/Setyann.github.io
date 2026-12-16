@@ -104,7 +104,7 @@
         "status": "Maintained",
         "private": true,
         "links": {
-            "demo": null,
+            "demo": "https://setyann.github.io/Pulse",
             "github": "https://github.com/Setyann/Pulse",
             "apk": "https://github.com/Setyann/Pulse/releases/download/v1.2.0/Pulse-v1.2.0.apk"
         }
